@@ -1,0 +1,100 @@
+🧭 🟢 Level 1: Grundlagen (2–4 Wochen)
+💻 Projekt 1: „System-Explorer“
+
+👉 Ziel: Linux wirklich verstehen
+
+Aufgaben:
+
+Installiere Linux (z. B. Ubuntu)
+Lerne diese Commands:
+ls, cd, pwd
+chmod, mkdir, rm
+Baue eine Ordnerstruktur wie:
+/projekte
+/logs
+/tools
+
+Mini-Projekt:
+👉 Schreibe ein Script:
+
+das Ordner automatisch erstellt
+und eine „log.txt“ anlegt
+🌐 🟡 Level 2: Netzwerk-Grundlagen (3–5 Wochen)
+💻 Projekt 2: „Internet-Tracker (legal)“
+
+👉 Ziel: verstehen, wie Daten im Netz laufen
+
+Lernen:
+
+IP-Adresse
+DNS
+Ports (80, 443)
+HTTP vs HTTPS
+
+Projekt:
+
+schreibe ein Python-Programm, das:
+deine eigene IP ausliest
+Webseiten anpingt
+Antwortzeiten misst
+
+👉 Ergebnis:
+„Ich sehe, wie schnell Server reagieren“
+
+🧠 🟡 Level 3: Daten & Analyse (4–6 Wochen)
+💻 Projekt 3: „Log Analyzer“
+
+👉 Perfekt passend zu deinem Datenbank-Tool
+
+Ziel:
+
+Daten speichern + auswerten
+
+Aufgaben:
+
+baue eine kleine Datenbank (SQLite reicht)
+speichere:
+Zeit
+Aktion
+Ergebnis
+
+Upgrade:
+
+Filterfunktion („zeige nur Fehler“)
+einfache Statistik (wie oft passiert was?)
+
+👉 Das ist sehr nah an echter IT-Security-Arbeit
+
+🐍 🔵 Level 4: Python Security Basics (6–8 Wochen)
+💻 Projekt 4: „Password Checker (harmlos)“
+
+👉 Ziel: verstehen, wie Sicherheit funktioniert
+
+Aufgaben:
+
+prüfe Passwortstärke:
+Länge
+Zahlen
+Sonderzeichen
+
+Upgrade:
+
+baue Passwort-Generator
+speichere Passwörter NICHT im Klartext (wichtig!)
+🔐 🔵 Level 5: Mini-Security Lab (später)
+💻 Projekt 5: „Test-Umgebung“
+
+👉 Ziel: echtes IT-Verständnis
+
+Du baust dir:
+
+1 Linux-System
+1 zweites Test-System (virtuell)
+
+Aufgaben:
+
+Netzwerke testen
+Dateien übertragen
+Logs vergleichen
+
+👉 Das ist der Einstieg in echtes Sicherheitsdenken

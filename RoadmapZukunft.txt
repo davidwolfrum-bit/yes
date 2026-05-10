@@ -1,0 +1,95 @@
+🧭 🟢 Phase 1: Jetzt (9.–10. Klasse)
+
+👉 Ziel: Fundament bauen
+
+🎓 Schule
+Fokus: gute Noten → später brauchst du Abi
+besonders wichtig:
+Mathe
+Englisch
+Informatik (falls vorhanden)
+💻 IT parallel (dein Vorteil)
+
+Du bist hier schon gut unterwegs 👍
+
+Mach weiter mit:
+
+Linux nutzen (Terminal sicher werden)
+Python lernen
+kleine Tools bauen (wie dein DB-Projekt)
+
+👉 Ziel:
+Du verstehst wie Systeme funktionieren, nicht nur wie man sie benutzt.
+
+🧭 🟡 Phase 2: 11.–13. Klasse (Oberstufe)
+
+👉 Ziel: Richtung festlegen + stärker werden
+
+💻 IT vertiefen
+Netzwerke verstehen (IP, DNS, Ports)
+mehr Python (kleine Projekte)
+evtl. Git/GitHub lernen
+🧠 Denkweise entwickeln
+Probleme logisch lösen
+Systeme analysieren
+🎯 Optional (kein Muss)
+erstes kleines Zertifikat (z. B. CompTIA ITF+ oder Security+ Vorbereitung)
+🧭 🕐 Phase 3: Bewerbung (wichtig!)
+
+👉 Ziel: duales Studium sichern
+
+💻 IT-duales Studium in Sachsen
+
+über Polizei / staatliche IT (Polizei Sachsen)
+
+📅 Zeitpunkt:
+Bewerbung: ca. 1 Jahr vor Studienstart
+meist: Herbst / Ende des Jahres vor Start
+📍 Beispiel:
+Abi: 2029
+Studium: 2029/2030
+Bewerbung: 2028
+🧪 Auswahlverfahren:
+Logiktest
+Mathe/Deutsch
+Gespräch / Assessment
+🧭 🔵 Phase 4: Duales Studium (3 Jahre)
+
+👉 Ziel: Profi werden
+
+💻 Inhalte:
+Programmierung
+Netzwerke
+IT-Sicherheit
+Datenbanken
+Systeme der Polizei
+
+👉 du arbeitest direkt an echten Systemen
+
+🧭 🔴 Phase 5: Berufseinstieg
+
+👉 Ziel: Spezialisierung
+
+Jetzt geht’s Richtung Cybercrime:
+
+IT-Forensik
+Cybercrime-Ermittlung
+digitale Spurensuche
+
+Evtl. bei:
+
+Bundeskriminalamt
+oder Landeskriminalamt
+🧭 🟣 Phase 6: 5+ Jahre Erfahrung
+
+👉 Ziel: Europol
+
+Jetzt wirst du interessant für:
+
+Europol
+
+Jobs dort:
+
+Cybercrime Analyst
+Digital Forensics Expert
+Cyber Investigator
